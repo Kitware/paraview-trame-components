@@ -33,6 +33,7 @@ classifiers = [
 dev = ["ruff", "python-semantic-release", "pre-commit"]
 ci = ["build", "pre-commit"]
 dockview = ["trame-dockview"]
+llm = ["trame-llm"]
 
 [build-system]
 requires = ["hatchling"]
